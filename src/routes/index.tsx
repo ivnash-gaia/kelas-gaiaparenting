@@ -11,6 +11,8 @@ import coupleYogaPoster from "@/lib/couple-yoga-poster";
 import { GTM_OFFER } from "@/lib/gtm-data";
 import newbornOnlinePoster from "@/lib/newborn-online-poster";
 import { NEWBORN_ONLINE_EVENT } from "@/lib/event-newborn-online";
+import speechDelayPoster from "@/lib/speech-delay-poster";
+import { SPEECH_DELAY_ONLINE_EVENT } from "@/lib/event-speech-delay-online";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -52,6 +54,23 @@ type EventItem = {
 };
 
 const EVENTS: EventItem[] = [
+  {
+    slug: "speech-delay-online",
+    to: "/kelas-speech-delay-anak-online",
+    tag: "Kelas Online",
+    title: "Kenali dan Cegah Speech Delay",
+    desc: "Tahapan perkembangan bahasa dan bicara anak, tanda awal speech delay, terapi wicara, sampai stimulasi 15 menit sehari di rumah. 2 sesi via Zoom bareng Dokter Anak.",
+    facts: [
+      { k: "Format", v: "Online · Zoom" },
+      { k: "Durasi", v: "2 Sesi" },
+      { k: "Lokasi", v: "Daring" },
+      // Run details come from the class page data, so a new run is edited in one place.
+      { k: "Jadwal", v: SPEECH_DELAY_ONLINE_EVENT.heroFacts.find((f) => f.k === "Jadwal terdekat")?.v ?? "" },
+    ],
+    price: SPEECH_DELAY_ONLINE_EVENT.priceNow,
+    status: "open",
+    image: speechDelayPoster.cardUrl,
+  },
   {
     slug: "newborn-online",
     to: "/kelas-newborn-online",

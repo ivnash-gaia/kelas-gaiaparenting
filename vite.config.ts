@@ -25,6 +25,7 @@ const PAGES = [
   "/couple-yoga-and-childbirth-preparation",
   "/kelas-gtm-online",
   "/kelas-newborn-online",
+  "/kelas-speech-delay-anak-online",
   "/test-page",
 ];
 
