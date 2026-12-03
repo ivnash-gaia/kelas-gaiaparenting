@@ -38,6 +38,11 @@ export const NAV: NavEntry[] = [
         label: "Tumbuh Kembang Anak 0–5 Tahun",
         hint: "Zoom · 4 sesi",
       },
+      {
+        to: "/kelas-speech-delay-anak-online",
+        label: "Kenali dan Cegah Speech Delay",
+        hint: "Zoom · 2 sesi",
+      },
       { to: "/kelas-laktasi-online", label: "Laktasi: Dukung ASI Eksklusif", hint: "Zoom · 4 sesi" },
     ],
   },

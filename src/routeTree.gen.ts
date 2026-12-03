@@ -19,6 +19,7 @@ import { Route as KelasNewbornCareAdvanceOnlineRouteImport } from './routes/kela
 import { Route as KelasNewbornCareOfflineRouteImport } from './routes/kelas-newborn-care-offline'
 import { Route as KelasNewbornCareOfflineSurabayaRouteImport } from './routes/kelas-newborn-care-offline-surabaya'
 import { Route as KelasNewbornOnlineRouteImport } from './routes/kelas-newborn-online'
+import { Route as KelasSpeechDelayAnakOnlineRouteImport } from './routes/kelas-speech-delay-anak-online'
 import { Route as KelasTumbuhKembangAnakOnlineRouteImport } from './routes/kelas-tumbuh-kembang-anak-online'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as TestPageRouteImport } from './routes/test-page'
@@ -76,6 +77,12 @@ const KelasNewbornOnlineRoute = KelasNewbornOnlineRouteImport.update({
   path: '/kelas-newborn-online',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KelasSpeechDelayAnakOnlineRoute =
+  KelasSpeechDelayAnakOnlineRouteImport.update({
+    id: '/kelas-speech-delay-anak-online',
+    path: '/kelas-speech-delay-anak-online',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const KelasTumbuhKembangAnakOnlineRoute =
   KelasTumbuhKembangAnakOnlineRouteImport.update({
     id: '/kelas-tumbuh-kembang-anak-online',
@@ -104,6 +111,7 @@ export interface FileRoutesByFullPath {
   '/kelas-newborn-care-offline': typeof KelasNewbornCareOfflineRoute
   '/kelas-newborn-care-offline-surabaya': typeof KelasNewbornCareOfflineSurabayaRoute
   '/kelas-newborn-online': typeof KelasNewbornOnlineRoute
+  '/kelas-speech-delay-anak-online': typeof KelasSpeechDelayAnakOnlineRoute
   '/kelas-tumbuh-kembang-anak-online': typeof KelasTumbuhKembangAnakOnlineRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/test-page': typeof TestPageRoute
@@ -119,6 +127,7 @@ export interface FileRoutesByTo {
   '/kelas-newborn-care-offline': typeof KelasNewbornCareOfflineRoute
   '/kelas-newborn-care-offline-surabaya': typeof KelasNewbornCareOfflineSurabayaRoute
   '/kelas-newborn-online': typeof KelasNewbornOnlineRoute
+  '/kelas-speech-delay-anak-online': typeof KelasSpeechDelayAnakOnlineRoute
   '/kelas-tumbuh-kembang-anak-online': typeof KelasTumbuhKembangAnakOnlineRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/test-page': typeof TestPageRoute
@@ -135,6 +144,7 @@ export interface FileRoutesById {
   '/kelas-newborn-care-offline': typeof KelasNewbornCareOfflineRoute
   '/kelas-newborn-care-offline-surabaya': typeof KelasNewbornCareOfflineSurabayaRoute
   '/kelas-newborn-online': typeof KelasNewbornOnlineRoute
+  '/kelas-speech-delay-anak-online': typeof KelasSpeechDelayAnakOnlineRoute
   '/kelas-tumbuh-kembang-anak-online': typeof KelasTumbuhKembangAnakOnlineRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/test-page': typeof TestPageRoute
@@ -152,6 +162,7 @@ export interface FileRouteTypes {
     | '/kelas-newborn-care-offline'
     | '/kelas-newborn-care-offline-surabaya'
     | '/kelas-newborn-online'
+    | '/kelas-speech-delay-anak-online'
     | '/kelas-tumbuh-kembang-anak-online'
     | '/privacy-policy'
     | '/test-page'
@@ -167,6 +178,7 @@ export interface FileRouteTypes {
     | '/kelas-newborn-care-offline'
     | '/kelas-newborn-care-offline-surabaya'
     | '/kelas-newborn-online'
+    | '/kelas-speech-delay-anak-online'
     | '/kelas-tumbuh-kembang-anak-online'
     | '/privacy-policy'
     | '/test-page'
@@ -182,6 +194,7 @@ export interface FileRouteTypes {
     | '/kelas-newborn-care-offline'
     | '/kelas-newborn-care-offline-surabaya'
     | '/kelas-newborn-online'
+    | '/kelas-speech-delay-anak-online'
     | '/kelas-tumbuh-kembang-anak-online'
     | '/privacy-policy'
     | '/test-page'
@@ -198,6 +211,7 @@ export interface RootRouteChildren {
   KelasNewbornCareOfflineRoute: typeof KelasNewbornCareOfflineRoute
   KelasNewbornCareOfflineSurabayaRoute: typeof KelasNewbornCareOfflineSurabayaRoute
   KelasNewbornOnlineRoute: typeof KelasNewbornOnlineRoute
+  KelasSpeechDelayAnakOnlineRoute: typeof KelasSpeechDelayAnakOnlineRoute
   KelasTumbuhKembangAnakOnlineRoute: typeof KelasTumbuhKembangAnakOnlineRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TestPageRoute: typeof TestPageRoute
@@ -275,6 +289,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KelasNewbornOnlineRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kelas-speech-delay-anak-online': {
+      id: '/kelas-speech-delay-anak-online'
+      path: '/kelas-speech-delay-anak-online'
+      fullPath: '/kelas-speech-delay-anak-online'
+      preLoaderRoute: typeof KelasSpeechDelayAnakOnlineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kelas-tumbuh-kembang-anak-online': {
       id: '/kelas-tumbuh-kembang-anak-online'
       path: '/kelas-tumbuh-kembang-anak-online'
@@ -311,6 +332,7 @@ const rootRouteChildren: RootRouteChildren = {
   KelasNewbornCareOfflineRoute: KelasNewbornCareOfflineRoute,
   KelasNewbornCareOfflineSurabayaRoute: KelasNewbornCareOfflineSurabayaRoute,
   KelasNewbornOnlineRoute: KelasNewbornOnlineRoute,
+  KelasSpeechDelayAnakOnlineRoute: KelasSpeechDelayAnakOnlineRoute,
   KelasTumbuhKembangAnakOnlineRoute: KelasTumbuhKembangAnakOnlineRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TestPageRoute: TestPageRoute,
