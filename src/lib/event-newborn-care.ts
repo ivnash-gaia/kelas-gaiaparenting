@@ -19,8 +19,8 @@ export const NEWBORN_CARE_EVENT: EventData = {
   heroImage: newbornHero,
 
   priceNow: "Rp 175.000",
-  priceWas: "Rp 350.000",
-  priceBadge: "Hemat 50%",
+  priceWas: "Rp 600.000",
+  priceBadge: "Hemat 71%",
   priceNote: "Join 1 sesi Rp 50.000 · Join 4 sesi Rp 175.000.",
 
   ctaPrimary: {
