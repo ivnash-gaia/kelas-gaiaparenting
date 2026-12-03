@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { EventPage } from "@/components/EventPage";
 import { MPASI_EVENT } from "@/lib/event-mpasi";
+import mpasiPoster from "@/lib/mpasi-poster";
 
 export const Route = createFileRoute("/kelas-mpasi-online")({
   head: () => ({
@@ -8,19 +9,20 @@ export const Route = createFileRoute("/kelas-mpasi-online")({
       { title: "Kelas Intensif MPASI 7 Hari | Gaia Parenting" },
       {
         name: "description",
-          content:
-            "Kelas online 7 sesi via Zoom (17–20 & 23–25 November 2026). Isinya panduan WHO/IDAI, deteksi alergi, menu BB booster, sampai koreksi tekstur MPASI langsung dari dokter. Rp 175rb, akses rekaman 6 bulan.",
+        content:
+          "Kelas online 7 sesi via Zoom bareng dokter spesialis anak: panduan WHO/IDAI, deteksi alergi, menu BB booster, sampai koreksi tekstur MPASI langsung dari dokter. Akses rekaman 6 bulan.",
       },
       { property: "og:title", content: "Kelas Intensif MPASI 7 Hari | Gaia Parenting" },
-        {
-          property: "og:description",
-          content:
-            "Kelas online 7 sesi via Zoom (17–20 & 23–25 November 2026). Isinya panduan WHO/IDAI, deteksi alergi, menu BB booster, sampai koreksi tekstur MPASI langsung dari dokter spesialis anak.",
-        },
+      {
+        property: "og:description",
+        content:
+          "Kelas online 7 sesi via Zoom: panduan WHO/IDAI, deteksi alergi, menu BB booster, sampai koreksi tekstur MPASI langsung dari dokter spesialis anak.",
+      },
       { property: "og:url", content: "https://kelas.gaiaparenting.com/kelas-mpasi-online" },
       { property: "og:type", content: "article" },
-      { property: "og:image", content: "https://kelas.gaiaparenting.com/og/mpasi-hero.jpg" },
-      { name: "twitter:image", content: "https://kelas.gaiaparenting.com/og/mpasi-hero.jpg" },
+      { property: "og:image", content: mpasiPoster.absoluteUrl },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: mpasiPoster.absoluteUrl },
     ],
     links: [{ rel: "canonical", href: "https://kelas.gaiaparenting.com/kelas-mpasi-online" }],
   }),

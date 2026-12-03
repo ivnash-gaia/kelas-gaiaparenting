@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { TopBar } from "@/components/TopBar";
-import mpasiHero from "@/assets/mpasi-hero.jpg";
 import newbornHero from "@/assets/newborn-care-hero.jpg";
 import tumbuhKembangHero from "@/assets/tumbuh-kembang-hero.jpg";
 import newbornOfflineHero from "@/assets/newborn-care-offline-hero.jpg";
@@ -11,6 +10,8 @@ import coupleYogaPoster from "@/lib/couple-yoga-poster";
 import { GTM_OFFER } from "@/lib/gtm-data";
 import newbornOnlinePoster from "@/lib/newborn-online-poster";
 import { NEWBORN_ONLINE_EVENT } from "@/lib/event-newborn-online";
+import { MPASI_EVENT } from "@/lib/event-mpasi";
+import mpasiPoster from "@/lib/mpasi-poster";
 import speechDelayPoster from "@/lib/speech-delay-poster";
 import { SPEECH_DELAY_ONLINE_EVENT } from "@/lib/event-speech-delay-online";
 
@@ -98,11 +99,12 @@ const EVENTS: EventItem[] = [
       { k: "Format", v: "Online · Zoom" },
       { k: "Durasi", v: "7 Sesi · ±7 jam" },
       { k: "Lokasi", v: "Daring" },
-      { k: "Jadwal", v: "17–20 & 23–25 November 2026" },
+      // Run details come from the class page data, so a new run is edited in one place.
+      { k: "Jadwal", v: MPASI_EVENT.heroFacts.find((f) => f.k === "Jadwal terdekat")?.v ?? "" },
     ],
-    price: "Rp 175.000",
+    price: MPASI_EVENT.priceNow,
     status: "open",
-    image: mpasiHero,
+    image: mpasiPoster.cardUrl,
   },
   {
     slug: "newborn-care-advance",
