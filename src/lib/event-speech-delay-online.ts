@@ -13,19 +13,22 @@ import speechDelayPoster from "./speech-delay-poster";
 //     and the price in the picture, so replace both files for every run.
 //   - ctaPrimary.href when the orderonline.id form changes.
 //   - `instructor` and the expert name in each curriculum title, if the line-up changes.
-//   - `testimonials`: real quotes only (the section stays hidden while the list is empty).
+//   - `testimonials`: real quotes only (empty now, so the section stays hidden).
 // KEEP `pixelName` as is, so Meta Ads reporting adds every run up under one event name.
 //
 // First run (8-9 Des 2026) comes from "GAIA EVENT: BRIEF KONTEN LANDING PAGE, Kelas Speech Delay
 // Online". Copy follows the brief. Small edits only:
 //   - which doctor teaches which session comes from the poster (the brief does not say);
 //   - the session time 19.00-20.00 WIB comes from the poster (the brief only has 19.00);
-//   - "Durasi" is just "2 Sesi": the brief says "±4 jam" but the poster shows 1 hour per session;
+//   - confirmed by the team on 3 Des 2026, where the brief and the poster disagreed: the class is
+//     for children aged 3 bulan-3 tahun (not "0-5 tahun"), and each session is 60 minutes, so
+//     "Durasi" is 2 Sesi, ±2 jam (not the brief's "±4 jam");
+//   - the two testimonials in the brief were left out on request, so the section is hidden;
 //   - "diffTitle" and "diffSub" are not in the brief and were written from its three points.
 export const SPEECH_DELAY_ONLINE_EVENT: EventData = {
   topbarTag: "Kelas Online",
 
-  heroTag: "Kelas Online via Zoom",
+  heroTag: "Kelas Online · Anak 3 Bulan–3 Tahun",
   heroTitle:
     'Setiap Anak Punya Waktu Bicara yang Berbeda, <em class="font-serif-em text-primary">Kenali Perkembangannya Sejak Dini</em>',
   // The class name, so Meta Ads reporting keeps one stable event name even if the headline is reworded.
@@ -35,7 +38,7 @@ export const SPEECH_DELAY_ONLINE_EVENT: EventData = {
 
   heroFacts: [
     { k: "Format", v: "Online" },
-    { k: "Durasi", v: "2 Sesi" },
+    { k: "Durasi", v: "2 Sesi (±2 jam)" },
     { k: "Lokasi", v: "Zoom Meeting" },
     { k: "Jadwal terdekat", v: "8–9 Des 2026" },
   ],
@@ -138,26 +141,9 @@ export const SPEECH_DELAY_ONLINE_EVENT: EventData = {
     },
   ],
 
-  // Real participant quotes from the brief: wording kept exactly as sent (including the stray
-  // quote mark after "bunda" and "kelas kelas"). Do not edit.
-  testimonials: [
-    {
-      stars: 5,
-      ico: "👩",
-      name: "Bunda Wenny Aurelia",
-      meta: "IVF & Endowarrior Mama",
-      quote:
-        "Pemantauan tumbuh kembang anak terutama di 1000 hari pertama kehidupan sangatlah penting, karena pertumbuhan dan perkembangan akan sangat pesat pada periode ini. Jadi buat bunda” yang punya bayi, buat ilmu tambahan bisa ikut kelas kelas, seperti kelas gaia ini. Presentasinya bagus dan lengkap, dan kita juga bisa mendengar banyak pertanyaan dan jawaban dari sesama bunda untuk menambah ilmu.",
-    },
-    {
-      stars: 5,
-      ico: "👩",
-      name: "Bunda Ida",
-      meta: "IRT, 34 th",
-      quote:
-        "Menjadi orang tua memang harus memberikan semua yang terbaik untuk anak, apalagi masalah tumbuh kembang anak. Kelas dari Gaia Parenting ini bermanfaat banget buat saya dan suami untuk belajar lebih banyak. Terima kasih Gaia Parenting buat ilmu ilmunya.",
-    },
-  ],
+  // No testimonials for this class yet (the brief's two quotes were left out on request).
+  // EventPage hides the section when this list is empty. Real quotes only, never placeholders.
+  testimonials: [],
 
   bonus: [
     { ico: "📚", h: "Modul Materi PDF", p: "Terdapat modul dari masing-masing materi berbentuk PDF." },

@@ -87,6 +87,18 @@ describe("schedule", () => {
     expect(rows.length).toBe(event.curriculum.length);
   });
 
+  test('the "±N jam" in the Durasi fact adds up from the session times', () => {
+    const durasi = event.heroFacts.find((f) => f.k === "Durasi").v;
+    const stated = durasi.match(/±\s*(\d+(?:[.,]\d+)?)\s*jam/);
+    if (!stated) return; // no hours promised, nothing to check
+    const hours = event.schedule.reduce((sum, s) => {
+      const m = s.t.match(/(\d{1,2})[.:](\d{2})\s*[–-]\s*(\d{1,2})[.:](\d{2})/);
+      if (!m) throw new Error(`Cannot read the time range: ${s.t}`);
+      return sum + (Number(m[3]) * 60 + Number(m[4]) - (Number(m[1]) * 60 + Number(m[2]))) / 60;
+    }, 0);
+    expect(Math.abs(hours - Number(stated[1].replace(",", ".")))).toBeLessThanOrEqual(0.5);
+  });
+
   test('the hero "Jadwal terdekat" starts with the first session day', () => {
     const fact = event.heroFacts.find((f) => f.k === "Jadwal terdekat").v;
     expect(fact.startsWith(String(rows[0].day))).toBe(true);

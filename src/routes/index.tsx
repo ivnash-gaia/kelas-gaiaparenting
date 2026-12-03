@@ -59,10 +59,10 @@ const EVENTS: EventItem[] = [
     to: "/kelas-speech-delay-anak-online",
     tag: "Kelas Online",
     title: "Kenali dan Cegah Speech Delay",
-    desc: "Tahapan perkembangan bahasa dan bicara anak, tanda awal speech delay, terapi wicara, sampai stimulasi 15 menit sehari di rumah. 2 sesi via Zoom bareng Dokter Anak.",
+    desc: "Untuk anak usia 3 bulan–3 tahun: tahapan perkembangan bicara, tanda awal speech delay, terapi wicara, sampai stimulasi 15 menit sehari di rumah. 2 sesi via Zoom bareng Dokter Anak.",
     facts: [
       { k: "Format", v: "Online · Zoom" },
-      { k: "Durasi", v: "2 Sesi" },
+      { k: "Durasi", v: "2 Sesi · ±2 jam" },
       { k: "Lokasi", v: "Daring" },
       // Run details come from the class page data, so a new run is edited in one place.
       { k: "Jadwal", v: SPEECH_DELAY_ONLINE_EVENT.heroFacts.find((f) => f.k === "Jadwal terdekat")?.v ?? "" },

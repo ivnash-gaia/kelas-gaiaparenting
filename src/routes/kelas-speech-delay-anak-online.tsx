@@ -8,17 +8,17 @@ const URL = "https://kelas.gaiaparenting.com/kelas-speech-delay-anak-online";
 export const Route = createFileRoute("/kelas-speech-delay-anak-online")({
   head: () => ({
     meta: [
-      { title: "Kelas Kenali dan Cegah Speech Delay | Gaia Parenting" },
+      { title: "Kelas Speech Delay Anak 3 Bulan–3 Tahun | Gaia Parenting" },
       {
         name: "description",
         content:
-          "Kelas online 2 sesi via Zoom bareng Dokter Anak: tahapan bicara anak, tanda awal speech delay, terapi wicara, dan stimulasi di rumah. Rekaman 6 bulan.",
+          "Kelas online 2 sesi via Zoom bareng Dokter Anak untuk anak 3 bulan–3 tahun: tahapan bicara, tanda awal speech delay, terapi wicara, stimulasi di rumah. Rekaman 6 bulan.",
       },
-      { property: "og:title", content: "Kelas Kenali dan Cegah Speech Delay | Gaia Parenting" },
+      { property: "og:title", content: "Kelas Speech Delay Anak 3 Bulan–3 Tahun | Gaia Parenting" },
       {
         property: "og:description",
         content:
-          "Kelas online 2 sesi via Zoom bareng Dokter Anak: kenali tahapan bicara anak, tanda awal speech delay, dan cara stimulasi di rumah.",
+          "Kelas online 2 sesi via Zoom bareng Dokter Anak untuk anak 3 bulan–3 tahun: kenali tahapan bicara, tanda awal speech delay, dan cara stimulasi di rumah.",
       },
       { property: "og:url", content: URL },
       { property: "og:type", content: "article" },
