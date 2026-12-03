@@ -18,9 +18,9 @@ export const NEWBORN_CARE_OFFLINE_EVENT: EventData = {
   ],
   heroImage,
 
-  priceNow: "Rp 550.000",
+  priceNow: "Rp 600.000",
   priceWas: "Rp 1.000.000",
-  priceBadge: "Hemat 45%",
+  priceBadge: "Hemat 40%",
   priceNote:
     'Harga untuk pasangan (Ayah + Bunda). Pakai kode <code>DISKON45GAIA</code> saat checkout.',
 

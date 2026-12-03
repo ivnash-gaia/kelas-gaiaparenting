@@ -9,7 +9,7 @@ export const Route = createFileRoute("/kelas-newborn-care-offline-surabaya")({
       {
         name: "description",
         content:
-          "Kelas offline praktik khusus Surabaya: persiapan persalinan, perawatan bayi, menyusui. Jadwal Oktober–Desember 2026 di Mitra Keluarga & National Hospital. Hemat 45% untuk pasangan.",
+          "Kelas offline praktik khusus Surabaya: persiapan persalinan, perawatan bayi, menyusui. Jadwal Oktober–Desember 2026 di Mitra Keluarga & National Hospital. Hemat 40% untuk pasangan.",
       },
       { property: "og:title", content: "Kelas Perawatan Bayi Baru Lahir (Offline) Surabaya | Gaia Parenting" },
       {

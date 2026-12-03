@@ -11,6 +11,8 @@ import { GTM_OFFER } from "@/lib/gtm-data";
 import newbornOnlinePoster from "@/lib/newborn-online-poster";
 import { NEWBORN_ONLINE_EVENT } from "@/lib/event-newborn-online";
 import { MPASI_EVENT } from "@/lib/event-mpasi";
+import { NEWBORN_CARE_OFFLINE_EVENT } from "@/lib/event-newborn-care-offline";
+import { NEWBORN_CARE_SURABAYA_EVENT } from "@/lib/event-newborn-care-surabaya";
 import mpasiPoster from "@/lib/mpasi-poster";
 import speechDelayPoster from "@/lib/speech-delay-poster";
 import { SPEECH_DELAY_ONLINE_EVENT } from "@/lib/event-speech-delay-online";
@@ -150,7 +152,7 @@ const EVENTS: EventItem[] = [
       { k: "Lokasi", v: "Jabodetabek, Bandung, Surabaya" },
       { k: "Jadwal", v: "Oktober–Desember 2026" },
     ],
-    price: "Rp 550.000",
+    price: NEWBORN_CARE_OFFLINE_EVENT.priceNow,
     status: "open",
     image: newbornOfflineHero,
   },
@@ -166,7 +168,7 @@ const EVENTS: EventItem[] = [
       { k: "Lokasi", v: "Surabaya" },
       { k: "Jadwal", v: "Oktober–Desember 2026" },
     ],
-    price: "Rp 550.000",
+    price: NEWBORN_CARE_SURABAYA_EVENT.priceNow,
     status: "open",
     image: newbornSurabayaHero,
   },
