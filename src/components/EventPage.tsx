@@ -197,25 +197,19 @@ export function EventPage({ event: EVENT }: { event: EventData }) {
 
   const PriceBlock = ({ centered = false }: { centered?: boolean }) => (
     <>
-      <div className={`${EVENT.priceNote ? "mb-1" : "mb-5"} flex flex-wrap items-baseline gap-x-2.5 gap-y-1 ${centered ? "justify-center" : ""}`}>
+      <div className={`mb-1 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 ${centered ? "justify-center" : ""}`}>
         <span className="font-display whitespace-nowrap text-[33px] font-semibold text-foreground">
           {EVENT.priceNow}
         </span>
-        {EVENT.priceWas && (
-          <span className="whitespace-nowrap text-[16px] text-ink-soft line-through">{EVENT.priceWas}</span>
-        )}
-        {EVENT.priceBadge && (
-          <span className="whitespace-nowrap rounded-md bg-primary/10 px-2 py-0.5 text-[11px] font-bold tracking-wide text-primary-deep">
-            {EVENT.priceBadge}
-          </span>
-        )}
+        <span className="whitespace-nowrap text-[16px] text-ink-soft line-through">{EVENT.priceWas}</span>
+        <span className="whitespace-nowrap rounded-md bg-primary/10 px-2 py-0.5 text-[11px] font-bold tracking-wide text-primary-deep">
+          {EVENT.priceBadge}
+        </span>
       </div>
-      {EVENT.priceNote && (
-        <p
-          className={`mb-5 text-[12.5px] text-ink-soft ${centered ? "text-center" : ""} [&_code]:rounded-[5px] [&_code]:bg-accent/40 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:font-bold [&_code]:tracking-wider [&_code]:text-primary-deep`}
-          dangerouslySetInnerHTML={{ __html: EVENT.priceNote }}
-        />
-      )}
+      <p
+        className={`mb-5 text-[12.5px] text-ink-soft ${centered ? "text-center" : ""} [&_code]:rounded-[5px] [&_code]:bg-accent/40 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:font-bold [&_code]:tracking-wider [&_code]:text-primary-deep`}
+        dangerouslySetInnerHTML={{ __html: EVENT.priceNote }}
+      />
     </>
   );
 
@@ -577,12 +571,10 @@ export function EventPage({ event: EVENT }: { event: EventData }) {
           <div className="font-display text-[19px] font-semibold leading-none text-foreground">
             {EVENT.priceNow}
           </div>
-          {(EVENT.priceWas || EVENT.priceBadge) && (
-            <div className="flex gap-1.5 text-[10.5px]">
-              {EVENT.priceWas && <span className="text-ink-soft line-through">{EVENT.priceWas}</span>}
-              {EVENT.priceBadge && <span className="font-bold text-primary-deep">{EVENT.priceBadge}</span>}
-            </div>
-          )}
+          <div className="flex gap-1.5 text-[10.5px]">
+            <span className="text-ink-soft line-through">{EVENT.priceWas}</span>
+            <span className="font-bold text-primary-deep">{EVENT.priceBadge}</span>
+          </div>
         </div>
         <a
           href={EVENT.ctaSecondary.href}

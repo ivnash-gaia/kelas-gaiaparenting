@@ -15,10 +15,8 @@ export type EventData = {
   heroFacts: { k: string; v: string }[];
   heroImage?: string;
   priceNow: string;
-  /** Strike-through price. Leave out (with priceBadge) when there is no discount to show. */
-  priceWas?: string;
-  priceBadge?: string;
-  /** Small line under the price; "" hides it. */
+  priceWas: string;
+  priceBadge: string;
   priceNote: string;
   ctaPrimary: { label: string; href: string };
   ctaSecondary: { label: string; href: string };
