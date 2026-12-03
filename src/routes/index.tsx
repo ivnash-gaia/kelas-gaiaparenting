@@ -11,6 +11,7 @@ import { GTM_OFFER } from "@/lib/gtm-data";
 import newbornOnlinePoster from "@/lib/newborn-online-poster";
 import { NEWBORN_ONLINE_EVENT } from "@/lib/event-newborn-online";
 import { MPASI_EVENT } from "@/lib/event-mpasi";
+import { NEWBORN_CARE_EVENT } from "@/lib/event-newborn-care";
 import mpasiPoster from "@/lib/mpasi-poster";
 import speechDelayPoster from "@/lib/speech-delay-poster";
 import { SPEECH_DELAY_ONLINE_EVENT } from "@/lib/event-speech-delay-online";
@@ -118,7 +119,7 @@ const EVENTS: EventItem[] = [
       { k: "Lokasi", v: "Daring" },
       { k: "Jadwal", v: "24 & 26–28 Oktober 2026" },
     ],
-    price: "Rp 175.000",
+    price: NEWBORN_CARE_EVENT.priceNow,
     status: "open",
     image: newbornHero,
   },

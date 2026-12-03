@@ -18,10 +18,8 @@ export const NEWBORN_CARE_EVENT: EventData = {
   ],
   heroImage: newbornHero,
 
-  priceNow: "Rp 175.000",
-  priceWas: "Rp 600.000",
-  priceBadge: "Hemat 71%",
-  priceNote: "Join 1 sesi Rp 50.000 · Join 4 sesi Rp 175.000.",
+  priceNow: "Rp 600.000",
+  priceNote: "",
 
   ctaPrimary: {
     label: "Daftar & Amankan Kursi",
@@ -202,10 +200,6 @@ export const NEWBORN_CARE_EVENT: EventData = {
     {
       q: "Kalau terlewat kelasnya gimana?",
       a: "Ayah Bunda akan tetap dapat materi dan rekaman Zoom yang akan di-share di group kelas bila sudah tersedia.",
-    },
-    {
-      q: "Bisa pilih salah satu kelas saja atau harus semua?",
-      a: "Bisa pilih salah satu kelas (Rp 50.000/sesi) atau bundling 4 sesi sekaligus (Rp 175.000), ya Bunda.",
     },
     {
       q: "Apakah ada group sharing?",
