@@ -8,13 +8,18 @@ import newbornOnlinePoster from "./newborn-online-poster";
 //   - heroFacts "Jadwal terdekat" and `schedule` (dates, times, status). The homepage card reads
 //     the dates and the price from here too, so nothing else needs touching.
 //   - priceNow / priceWas / priceBadge / priceNote (the Diapers Merries NB giveaway in priceNote
-//     and in `bonus` belongs to the 26-30 Nov 2026 run; remove it when that run is over).
+//     and in `bonus` is on for the 26-30 Nov and 28-30 Des 2026 runs; remove it when it stops).
 //   - ctaPrimary.href when the orderonline.id form changes.
-//   - `instructor` and the expert name in each curriculum title, if the line-up changes.
+//   - `instructor` and the expert name in each curriculum title, if the line-up changes. The ORDER
+//     of the three curriculum blocks follows the order of the sessions, and that order changed
+//     between runs (Nov: persalinan, perawatan bayi, menyusui; Des: persalinan, menyusui,
+//     perawatan bayi), so check the brief's "Sesi 1/2/3" and keep `schedule` in the same order.
 //   - `testimonials`: real quotes only (the section stays hidden while the list is empty).
 // KEEP `pixelName` as is, so Meta Ads reporting adds every run up under one event name.
 //
 // First run (26-27 & 30 Nov 2026) comes from "GAIA EVENT: BRIEF KONTEN LANDING PAGE".
+// Second run (28-30 Des 2026) comes from "BRIEF KONTEN LANDING PAGE NB Online Des": new obgyn
+// (dr. Aviasti), menyusui and perawatan bayi swap places, poster unchanged (it has no dates).
 // Copy follows the brief. Small edits only: dashes used as drama turned into commas, and two
 // typos in the curriculum fixed ("& cegah komplikasi", "Do & Don't").
 export const NEWBORN_ONLINE_EVENT: EventData = {
@@ -32,7 +37,7 @@ export const NEWBORN_ONLINE_EVENT: EventData = {
     { k: "Format", v: "Online (Zoom)" },
     { k: "Durasi", v: "3 Materi (±4 jam)" },
     { k: "Lokasi", v: "Zoom Meeting · Seluruh Indonesia" },
-    { k: "Jadwal terdekat", v: "26–27 & 30 Nov 2026" },
+    { k: "Jadwal terdekat", v: "28–30 Des 2026" },
   ],
   heroImage: newbornOnlinePoster.url,
 
@@ -77,7 +82,7 @@ export const NEWBORN_ONLINE_EVENT: EventData = {
   curriculum: [
     {
       ses: "Sesi 1",
-      title: "Kondisi Ibu dan Janin Menuju Persalinan (dr. Ruswantriani, Sp.OG)",
+      title: "Kondisi Ibu dan Janin Menuju Persalinan (dr. Aviasti Pratiwi Andayani, Sp.OG)",
       items: [
         "Kondisi ibu dan janin menuju pembukaan lengkap",
         "Kecemasan saat hamil",
@@ -98,17 +103,6 @@ export const NEWBORN_ONLINE_EVENT: EventData = {
     },
     {
       ses: "Sesi 2",
-      title: "Praktik Perawatan Bayi Baru Lahir (Gita Suci Pratiwi, A.Md.Kep., CFPY)",
-      items: [
-        "Tanda bayi baru lahir sehat",
-        "Tanda bahaya bayi baru lahir",
-        "Memandikan bayi",
-        "Perawatan tali pusat dan kondisi tali pusat berbahaya",
-        "Membedong bayi",
-      ],
-    },
-    {
-      ses: "Sesi 3",
       title: "Persiapan Menyusui bagi Orang Tua Baru (Inong Mala, S.Psi.)",
       items: [
         "Hospital bag: keperluan persalinan (untuk Ibu, Ayah, dan Bayi)",
@@ -118,6 +112,17 @@ export const NEWBORN_ONLINE_EVENT: EventData = {
         "Proses pembentukan ASI",
         "Teknik posisi menyusui",
         "Teknik perlekatan menyusui",
+      ],
+    },
+    {
+      ses: "Sesi 3",
+      title: "Praktik Perawatan Bayi Baru Lahir (Gita Suci Pratiwi, A.Md.Kep., CFPY)",
+      items: [
+        "Tanda bayi baru lahir sehat",
+        "Tanda bahaya bayi baru lahir",
+        "Memandikan bayi",
+        "Perawatan tali pusat dan kondisi tali pusat berbahaya",
+        "Membedong bayi",
       ],
     },
   ],
@@ -141,18 +146,18 @@ export const NEWBORN_ONLINE_EVENT: EventData = {
   diffSub: "Hal yang tidak bisa kamu dapat dari video atau artikel di internet.",
 
   schedule: [
-    { d: "Kamis, 26 Nov 2026 (Materi 1)", t: "19.00–20.00 WIB", status: "open", month: "November 2026" },
-    { d: "Jumat, 27 Nov 2026 (Materi 2)", t: "19.00–20.30 WIB", status: "open", month: "November 2026" },
-    { d: "Senin, 30 Nov 2026 (Materi 3)", t: "16.00–17.30 WIB", status: "open", month: "November 2026" },
+    { d: "Senin, 28 Des 2026 (Materi 1)", t: "19.00–20.00 WIB", status: "open", month: "Desember 2026" },
+    { d: "Selasa, 29 Des 2026 (Materi 2)", t: "16.00–17.30 WIB", status: "open", month: "Desember 2026" },
+    { d: "Rabu, 30 Des 2026 (Materi 3)", t: "19.00–20.30 WIB", status: "open", month: "Desember 2026" },
   ],
   venue: "Online via Zoom Meeting · Bisa diikuti dari seluruh Indonesia",
 
   instructor: [
     {
       ico: "👩‍⚕️",
-      name: "dr. Ruswantriani, Sp.OG",
+      name: "dr. Aviasti Pratiwi Andayani, Sp.OG",
       role: "Dokter Spesialis Kebidanan & Kandungan",
-      bio: "Lulusan S1 FK Universitas Kristen Maranatha (Bandung) & Spesialis Obgyn di FK UI.",
+      bio: "Lulusan Spesialis Obgyn di FK Universitas Padjadjaran.",
     },
     {
       ico: "🧘‍♀️",
