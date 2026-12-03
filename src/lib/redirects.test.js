@@ -18,7 +18,7 @@ const pages = [...config.matchAll(/^\s*"(\/[^"]*)",?\s*$/gm)].map((m) => m[1]);
 
 describe("redirects", () => {
   test("the page list was read from vite.config.ts", () => {
-    expect(pages).toContain("/kelas-newborn-care-online");
+    expect(pages).toContain("/kelas-newborn-care-advance-online");
     expect(pages.length).toBeGreaterThan(8);
   });
 
@@ -47,7 +47,7 @@ describe("redirects", () => {
     }
   });
 
-  test("the Advance online class moved from /kelas-newborn-care to /kelas-newborn-care-online", () => {
-    expect(rules).toContainEqual({ from: "/kelas-newborn-care", to: "/kelas-newborn-care-online", status: "301" });
+  test("the Advance online class moved from /kelas-newborn-care to /kelas-newborn-care-advance-online", () => {
+    expect(rules).toContainEqual({ from: "/kelas-newborn-care", to: "/kelas-newborn-care-advance-online", status: "301" });
   });
 });
