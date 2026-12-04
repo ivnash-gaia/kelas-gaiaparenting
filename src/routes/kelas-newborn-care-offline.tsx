@@ -9,13 +9,13 @@ export const Route = createFileRoute("/kelas-newborn-care-offline")({
       {
         name: "description",
         content:
-          "Kelas offline praktik untuk orang tua baru: persiapan persalinan, perawatan bayi, menyusui. Jadwal Oktober–Desember 2026 di Jabodetabek, Bandung, dan Surabaya. Hemat 40% untuk pasangan.",
+          "Kelas offline praktik untuk orang tua baru: persiapan persalinan, perawatan bayi, menyusui. Jadwal Desember 2026–April 2027 di Jabodetabek, Bandung, dan Surabaya. Hemat 40% untuk pasangan.",
       },
       { property: "og:title", content: "Kelas Perawatan Bayi Baru Lahir (Offline) | Gaia Parenting" },
       {
         property: "og:description",
         content:
-          "Kelas offline praktik bareng dokter & bidan. Siapin diri menyambut si kecil, jadwal Oktober–Desember 2026 di Jabodetabek, Bandung, dan Surabaya.",
+          "Kelas offline praktik bareng dokter & bidan. Siapin diri menyambut si kecil, jadwal Desember 2026–April 2027 di Jabodetabek, Bandung, dan Surabaya.",
       },
       { property: "og:url", content: "https://kelas.gaiaparenting.com/kelas-newborn-care-offline" },
       { property: "og:type", content: "article" },

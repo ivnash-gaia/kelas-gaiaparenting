@@ -10,7 +10,7 @@ export const NEWBORN_CARE_SURABAYA_EVENT: EventData = {
     { k: "Format", v: "Offline · Praktik" },
     { k: "Durasi", v: "3 Sesi (±6 jam)" },
     { k: "Lokasi", v: "Surabaya" },
-    { k: "Jadwal terdekat", v: "Oktober–Desember 2026" },
+    { k: "Jadwal terdekat", v: "12 Desember 2026" },
   ],
   ctaSecondary: {
     label: "Tanya dulu via WhatsApp",

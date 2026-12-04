@@ -14,7 +14,7 @@ export const NEWBORN_CARE_OFFLINE_EVENT: EventData = {
     { k: "Format", v: "Offline · Praktik" },
     { k: "Durasi", v: "3 Sesi (±6 jam)" },
     { k: "Lokasi", v: "Jabodetabek, Surabaya, Bandung" },
-    { k: "Jadwal terdekat", v: "Oktober–Desember 2026" },
+    { k: "Jadwal terdekat", v: "Desember 2026–April 2027" },
   ],
   heroImage,
 
@@ -22,7 +22,7 @@ export const NEWBORN_CARE_OFFLINE_EVENT: EventData = {
   priceWas: "Rp 1.000.000",
   priceBadge: "Hemat 40%",
   priceNote:
-    'Harga untuk pasangan (Ayah + Bunda). Pakai kode <code>DISKON45GAIA</code> saat checkout.',
+    'Harga untuk pasangan (Ayah + Bunda). Pakai kode <code>DISKON40GAIA</code> saat checkout.',
 
   ctaPrimary: {
     label: "Daftar & Amankan Kursi",
@@ -98,41 +98,44 @@ export const NEWBORN_CARE_OFFLINE_EVENT: EventData = {
   diffSub: "Hal yang tidak bisa kamu dapat dari video atau artikel di internet.",
 
   schedule: [
-    { month: "Oktober 2026", d: "Sabtu, 10 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "MMC Kuningan", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 10 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Altius Hospital Bekasi", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 17 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Lume Coffee Tebet", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 17 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Surabaya", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 17 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "RSIA TAMBAK", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 24 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital MT Haryono", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 24 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital PIK", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 24 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Kelapa Gading", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 31 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Eduplex Bandung", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 31 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital BSD", status: "open" },
-    { month: "Oktober 2026", d: "Sabtu, 31 Oktober 2026", t: "08.30 – 12.00 WIB", loc: "National Hospital Surabaya", status: "open" },
-
-    { month: "November 2026", d: "Sabtu, 7 November 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital Bekasi", status: "open" },
-    { month: "November 2026", d: "Sabtu, 7 November 2026", t: "08.30 – 12.00 WIB", loc: "MRCCC Siloam Semanggi", status: "open" },
-    { month: "November 2026", d: "Sabtu, 7 November 2026", t: "08.30 – 12.00 WIB", loc: "Mitra keluarga Depok", status: "open" },
-    { month: "November 2026", d: "Sabtu, 14 November 2026", t: "08.30 – 12.00 WIB", loc: "MMC Kuningan", status: "open" },
-    { month: "November 2026", d: "Sabtu, 14 November 2026", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Surabaya", status: "open" },
-    { month: "November 2026", d: "Sabtu, 14 November 2026", t: "08.30 – 12.00 WIB", loc: "United Grand Hall", status: "open" },
-    { month: "November 2026", d: "Sabtu, 21 November 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital BSD", status: "open" },
-    { month: "November 2026", d: "Sabtu, 21 November 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital MT Haryono", status: "open" },
-    { month: "November 2026", d: "Sabtu, 21 November 2026", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Bintaro Hospital", status: "open" },
-    { month: "November 2026", d: "Sabtu, 28 November 2026", t: "08.30 – 12.00 WIB", loc: "Eduplex Bandung", status: "open" },
-    { month: "November 2026", d: "Sabtu, 28 November 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital Pluit", status: "open" },
-    { month: "November 2026", d: "Sabtu, 28 November 2026", t: "08.30 – 12.00 WIB", loc: "National Hospital Surabaya", status: "open" },
-
-    { month: "Desember 2026", d: "Sabtu, 5 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Jakarta Pusat", status: "open" },
-    { month: "Desember 2026", d: "Sabtu, 5 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Depok (menunggu konfirmasi)", status: "open" },
-    { month: "Desember 2026", d: "Sabtu, 5 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Tangerang", status: "open" },
-    { month: "Desember 2026", d: "Senin, 7 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Jakarta Selatan", status: "open" },
-    { month: "Desember 2026", d: "Sabtu, 12 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Jakarta Selatan", status: "open" },
+    { month: "Desember 2026", d: "Sabtu, 5 Desember 2026", t: "08.30 – 12.00 WIB", loc: "RSU Bunda Jakarta", status: "open" },
+    { month: "Desember 2026", d: "Sabtu, 5 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Primaya Hospital Depok", status: "open" },
+    { month: "Desember 2026", d: "Sabtu, 12 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Kelapa Gading", status: "open" },
+    { month: "Desember 2026", d: "Sabtu, 12 Desember 2026", t: "08.30 – 12.00 WIB", loc: "RSIA Bunda Ciputat", status: "open" },
     { month: "Desember 2026", d: "Sabtu, 12 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Surabaya", status: "open" },
+    { month: "Desember 2026", d: "Sabtu, 19 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital MT Haryono", status: "open" },
     { month: "Desember 2026", d: "Sabtu, 19 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Bandung", status: "open" },
+    { month: "Desember 2026", d: "Minggu, 20 Desember 2026", t: "08.30 – 12.00 WIB", loc: "Eka Hospital PIK", status: "open" },
+
+    { month: "Januari 2027", d: "Sabtu, 9 Januari 2027", t: "08.30 – 12.00 WIB", loc: "Mayapada Hospital Kuningan (menunggu konfirmasi)", status: "open" },
+    { month: "Januari 2027", d: "Sabtu, 9 Januari 2027", t: "08.30 – 12.00 WIB", loc: "Primaya Hospital Bekasi Barat", status: "open" },
+    { month: "Januari 2027", d: "Sabtu, 16 Januari 2027", t: "08.30 – 12.00 WIB", loc: "Primaya Hospital Kelapa Gading", status: "open" },
+    { month: "Januari 2027", d: "Sabtu, 16 Januari 2027", t: "08.30 – 12.00 WIB", loc: "RSU Bunda Ciputat (menunggu konfirmasi)", status: "open" },
+    { month: "Januari 2027", d: "Sabtu, 23 Januari 2027", t: "08.30 – 12.00 WIB", loc: "Eka Hospital Pluit (menunggu konfirmasi)", status: "open" },
+    { month: "Januari 2027", d: "Sabtu, 30 Januari 2027", t: "08.30 – 12.00 WIB", loc: "EMC Grha Kedoya", status: "open" },
+
+    { month: "Februari 2027", d: "Sabtu, 6 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Hospital Depok", status: "open" },
+    { month: "Februari 2027", d: "Sabtu, 6 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Mayapada Hospital Tangerang (menunggu konfirmasi)", status: "open" },
+    { month: "Februari 2027", d: "Minggu, 7 Februari 2027", t: "08.30 – 12.00 WIB", loc: "RSIA Bunda Jakarta", status: "open" },
+    { month: "Februari 2027", d: "Sabtu, 13 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Kelapa Gading", status: "open" },
+    { month: "Februari 2027", d: "Sabtu, 13 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Eka Hospital MT Haryono (menunggu konfirmasi)", status: "open" },
+    { month: "Februari 2027", d: "Sabtu, 20 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Mayapada Hospital Jakarta Timur (menunggu konfirmasi)", status: "open" },
+    { month: "Februari 2027", d: "Sabtu, 27 Februari 2027", t: "08.30 – 12.00 WIB", loc: "Hermina Hospital Depok (menunggu konfirmasi)", status: "open" },
+
+    { month: "Maret 2027", d: "Sabtu, 6 Maret 2027", t: "08.30 – 12.00 WIB", loc: "RSIA Bunda Ciputat (menunggu konfirmasi)", status: "open" },
+    { month: "Maret 2027", d: "Minggu, 7 Maret 2027", t: "08.30 – 12.00 WIB", loc: "RSIA Bunda Jakarta (menunggu konfirmasi)", status: "open" },
+    { month: "Maret 2027", d: "Sabtu, 20 Maret 2027", t: "08.30 – 12.00 WIB", loc: "EMC Grha Kedoya (menunggu konfirmasi)", status: "open" },
+    { month: "Maret 2027", d: "Sabtu, 27 Maret 2027", t: "08.30 – 12.00 WIB", loc: "Eka Hospital PIK (menunggu konfirmasi)", status: "open" },
+
+    { month: "April 2027", d: "Sabtu, 3 April 2027", t: "08.30 – 12.00 WIB", loc: "Mitra Keluarga Depok", status: "open" },
+    { month: "April 2027", d: "Sabtu, 3 April 2027", t: "08.30 – 12.00 WIB", loc: "RSIA Bunda Jakarta (menunggu konfirmasi)", status: "open" },
+    { month: "April 2027", d: "Sabtu, 10 April 2027", t: "08.30 – 12.00 WIB", loc: "Mayapada Hospital Tangerang (menunggu konfirmasi)", status: "open" },
+    { month: "April 2027", d: "Sabtu, 10 April 2027", t: "08.30 – 12.00 WIB", loc: "Eka Hospital MT Haryono (menunggu konfirmasi)", status: "open" },
+    { month: "April 2027", d: "Sabtu, 17 April 2027", t: "08.30 – 12.00 WIB", loc: "Eka Hospital Pluit (menunggu konfirmasi)", status: "open" },
+    { month: "April 2027", d: "Sabtu, 17 April 2027", t: "08.30 – 12.00 WIB", loc: "Mayapada Hospital Jakarta Timur (menunggu konfirmasi)", status: "open" },
   ],
   venue:
-    "Tersedia di Jabodetabek (Jakarta, Bekasi, Depok, BSD, Bintaro), Bandung, dan Surabaya. Lokasi spesifik tertera di tiap jadwal. Untuk Desember, lokasi masih level area/kota dan akan dikonfirmasi (dapat berubah sewaktu-waktu).",
+    "Tersedia di Jabodetabek (Jakarta, Bekasi, Depok, Tangerang, Ciputat, Kelapa Gading, PIK), Bandung, dan Surabaya. Lokasi spesifik tertera di tiap jadwal. Lokasi Bandung dan Surabaya di Desember masih level kota dan akan dikonfirmasi. Jadwal bertanda (menunggu konfirmasi) dapat berubah sewaktu-waktu.",
 
   instructor: [
     { ico: "👩‍⚕️", name: "dr. Aviasti Pratiwi A, Sp.OG", role: "Dokter Spesialis Obstetri & Ginekologi · Bandung", bio: "Anggota Ikatan Dokter Indonesia (IDI) dan Perkumpulan Obstetri & Ginekologi Indonesia (POGI)." },
